@@ -6,10 +6,9 @@ This graphical user interface is using the [coffee ordering system server](https
 ### All documentation is separated into the following sections:
 (Some of the documentation is only in Norwegian due to the nature of the project.)
 
-[Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
-
-[Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
-
-[Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
-
-[Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
+* [Home](https://github.com/mari-dot-tj/cos-client/wiki/Home)
+* [Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
+    * [User stories](https://github.com/mari-dot-tj/cos-client/wiki/User-stories)
+    * [Domain model](https://github.com/mari-dot-tj/cos-client/wiki/Domain-model)
+* [System](https://github.com/mari-dot-tj/cos-client/wiki/System)
+    * [The server API](https://github.com/mari-dot-tj/cos-client/wiki/The-server-API)
