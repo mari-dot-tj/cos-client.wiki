@@ -12,7 +12,7 @@
 | 7 | Bedriftskunde |  Å se ordre historikk | Jeg kan se på mine tidligere bestillinger | Må ha aktiv konto og være logget inn. Må ha plassert minst en tidligere ordre |
 | 8 | Bedriftskunde |  Å sette en fast ordre | Jeg kan ha en gående ordre med kaffen og intervallet jeg ønsker | Må ha aktiv konto og være logget inn |
 | 9 | Bedriftskunde |  Å se en oversikt over faste ordre | Jeg kan se mine faste ordre | Må ha aktiv konto og være logget inn. Må ha minst en aktiv ordre|
-| 10 | Bedriftskunde |  Å avbryte en fast ordre | Jeg kan avslutte å motta kaffe | Må ha aktiv konto og være logget inn. Må ha plassert minst en fast ordre|
+| 10 | Bedriftskunde |  Å kansellere en fast ordre | Jeg kan avslutte å motta kaffe | Må ha aktiv konto og være logget inn. Må ha plassert minst en fast ordre|
 | 11 | Bedriftskunde |  Å endre min kontoinformasjon | Jeg kan oppdatere mine opplysninger | Må ha aktiv konto og være logget inn|
 | 12 | Bedriftskunde |  Å få mail ved ny ordre | Jeg vet at ordren er bekreftet | Må ha aktiv konto og være logget inn. Må plassere en ordre|
 
