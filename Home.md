@@ -1,5 +1,7 @@
-## Welcome to the cos-client wiki-page!
-
+## Welcome to the cos-client wiki-page – a coffee ordering system!
+***
+This graphical user interface is using the [coffee ordering system server](https://github.com/mari-dot-tj/cos-server). All documentation here is then related to the server as well.
+***
 
 ### All documentation is separated into the following sections:
 (Some of the documentation is only in Norwegian due to the nature of the project.)
