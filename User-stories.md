@@ -16,4 +16,6 @@
 | 11 | Bedriftskunde |  Å endre min kontoinformasjon | Jeg kan oppdatere mine opplysninger | Må ha aktiv konto og være logget inn|
 | 12 | Bedriftskunde |  Å få mail ved ny ordre | Jeg vet at ordren er bekreftet | Må ha aktiv konto og være logget inn. Må plassere en ordre|
 
-[Back](Claims) - [Home](Home)
+***
+
+[Back](Demands) - [Home](Home)
