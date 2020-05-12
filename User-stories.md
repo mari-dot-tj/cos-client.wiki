@@ -1,6 +1,4 @@
-# Claims
-
-# User-stories for hverdagshelt
+# User-stories
 
 
 | User story # | Som .. | Ønsker jeg.. | Slik at.. | Krav |
