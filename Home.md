@@ -7,7 +7,7 @@ This graphical user interface is using the [coffee ordering system server](https
 (Some of the documentation is only in Norwegian due to the nature of the project.)
 
 * [Home](https://github.com/mari-dot-tj/cos-client/wiki/Home)
-* [Claims](https://github.com/mari-dot-tj/cos-client/wiki/Claims)
+* [Demands](https://github.com/mari-dot-tj/cos-client/wiki/Demands)
     * [User stories](https://github.com/mari-dot-tj/cos-client/wiki/User-stories)
     * [Domain model](https://github.com/mari-dot-tj/cos-client/wiki/Domain-model)
     * [ER diagram](https://github.com/mari-dot-tj/cos-client/wiki/ER-diagram)
