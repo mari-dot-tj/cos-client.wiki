@@ -52,4 +52,6 @@ _Where \* signalise foregin key, and \_[attribute]\_ signalise primary key._
 
 **Delivery_day**(\_del_day_id\_, day_of_week)
 
-[Back](Claims) - [Home](Home)
+***
+
+[Back](Demands) - [Home](Home)
