@@ -1,0 +1,1 @@
+## Here you will find anything from API to the server as well as the system architecture and databasemodel.
