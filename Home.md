@@ -1,6 +1,6 @@
 ## Welcome to the cos-client wiki-page – a coffee ordering system!
 ***
-This graphical user interface is using the [coffee ordering system server](https://github.com/mari-dot-tj/cos-server). All documentation here is then related to the server as well.
+This graphical user interface is using the [coffee ordering system server](https://github.com/mari-dot-tj/cos-server). All documentation here is then related to the server as well – it is the complete project.
 ***
 
 ### All documentation is separated into the following sections:
