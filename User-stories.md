@@ -6,4 +6,4 @@
 | 1 | Bruker | Å legge til ordre | Jeg kan få kaffe | Bruker er registrert i systemet |
 
 
-[Back](Home) - [Home](Home)
+[Back](Claims) - [Home](Home)
