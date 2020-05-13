@@ -3,8 +3,6 @@
 ***
 [The server API](https://github.com/mari-dot-tj/cos-client/wiki/The-server-API)
 
-[The server API](https://github.com/mari-dot-tj/cos-client/wiki/The-server-API)
-
 [ER diagram](https://github.com/mari-dot-tj/cos-client/wiki/ER-diagram)
 
 [Prodject setup – server](https://github.com/mari-dot-tj/cos-client/wiki/Project-setup-–-server)
