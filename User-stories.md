@@ -4,7 +4,7 @@
 | User story # | Som .. | Ønsker jeg.. | Slik at.. | Krav |
 | ------ | ------ | ------ | ------ | ------ |
 | 1 | Bedriftskunde | Å legge til ordre | Jeg kan få kaffe | Bruker er registrert i systemet |
-| 2 | Bedriftskunde |  Å opprette brukerkonto | Jeg kan bestille kaffe fra Jacobsen og Svart | Gyldig epost og organisasjonsnummer, ingen er registrert med samme mail/oranisasjonsnummer i systemet|
+| 2 | Bedriftskunde |  Å opprette brukerkonto | Jeg kan bestille kaffe fra Jacobsen og Svart | Gyldig epost og organisasjonsnummer, ingen er registrert med samme mail/organisasjonsnummer  i systemet|
 | 3 | Bedriftskunde |  Å logge inn | Jeg kan komme inn i bestillingssystemet | Ha en aktiv konto i systemet |
 | 4 | Bedriftskunde |  Å logge ut | Jeg kan avslutte sesjonen jeg er i | Bruker er innlogget i systemet |
 | 5 | Bedriftskunde |  Å endre passord | Jeg får ønsket passord | Være innlogget og huske gammelt passord |
