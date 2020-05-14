@@ -12,9 +12,9 @@ This graphical user interface is using the [coffee ordering system API](https://
 * [System](https://github.com/mari-dot-tj/cos-client/wiki/System)
     * [The server API](https://github.com/mari-dot-tj/cos-client/wiki/The-server-API)
     * [ER diagram](https://github.com/mari-dot-tj/cos-client/wiki/ER-diagram)
-    * [Prodject setup – server](https://github.com/mari-dot-tj/cos-client/wiki/Project-setup-–-server)
-    * [Prodject structure – server](https://github.com/mari-dot-tj/cos-client/wiki/Project-structure-–-server)
-    * [Prodject setup – client](https://github.com/mari-dot-tj/cos-client/wiki/Project-setup-–-client)
-    * [Prodject structure – client](https://github.com/mari-dot-tj/cos-client/wiki/Project-structure-–-client)
+    * [Project setup – server](https://github.com/mari-dot-tj/cos-client/wiki/Project-setup-–-server)
+    * [Project structure – server](https://github.com/mari-dot-tj/cos-client/wiki/Project-structure-–-server)
+    * [Project setup – client](https://github.com/mari-dot-tj/cos-client/wiki/Project-setup-–-client)
+    * [Project structure – client](https://github.com/mari-dot-tj/cos-client/wiki/Project-structure-–-client)
 
 (Some of the documentation is only in Norwegian due to the nature of the project.)
